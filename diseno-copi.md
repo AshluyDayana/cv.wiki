@@ -92,18 +92,4 @@ Peso ideal de las imágenes: **200 KB – 300 KB**
 
 Con el fin de asegurar una estructura organizada, mantenible y escalable para el desarrollo del sistema **CodeRush**, se definió una arquitectura de carpetas que permite separar adecuadamente los recursos estáticos, las páginas de la aplicación y los componentes compartidos.
 
-En primer lugar, se encuentra la carpeta **wwwroot**, la cual contiene todos los recursos estáticos utilizados por la aplicación.
-
-Dentro de **wwwroot** se ubica la carpeta **css**, que almacena los archivos responsables de la apariencia visual del sistema.
-
-Asimismo, se encuentra la carpeta **images**, destinada a almacenar los recursos gráficos utilizados dentro de la interfaz del sistema.
-
-Por otra parte, la carpeta **js** contiene los archivos JavaScript utilizados para implementar funcionalidades interactivas dentro del sistema.
-
-Posteriormente, se encuentra la carpeta **Pages**, la cual contiene las vistas principales del sistema desarrolladas mediante **Razor Pages**.
-
-Dentro de la carpeta **Pages** se incluye la subcarpeta **Shared**, que contiene componentes reutilizables dentro del sistema.
-
-Finalmente, el proyecto incluye el archivo *favicon.ico*.
-
 #### Estructura del proyecto CodeRush
